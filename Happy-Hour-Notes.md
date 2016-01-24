@@ -9,7 +9,7 @@ Some notes taken over happy hour with @cweber and @ngrad
 Attempt at transcribing some of these notes into action items:
 
 **Language**
-Case studies and techniques should be written about in the third person. Use they instead of we— this can help foster outside collaboration/contributions.
+Case studies and techniques should be written about in the third person. Use they instead of we— this can help foster outside collaboration/contributions. We decided ultimately that 1st person is more engaging than 3rd person.
 
 **Layout**
 Acceptable for the homepage to have a different layout than the rest of the site. Case studies and technique pages could benefit from a sidebar that contains an index of contents.
