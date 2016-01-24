@@ -1,3 +1,5 @@
+# Happy Hour Notes
+
 Some notes taken over happy hour with @cweber and @ngrad 
 
 ![img_4108](https://cloud.githubusercontent.com/assets/1198350/9148974/fe6c46e2-3d60-11e5-9189-9af66176fc41.JPG)
